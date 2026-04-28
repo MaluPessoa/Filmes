@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Oswald:wght@200..700&display=swap');
+
+
+:root {
+  --bg: #f4f6fb;
+  --card: #fff2f2;
+  --text: #000000;
+  --muted: #6b7280;
+  --primary: #dc2626;
+  --primary-hover: #ab1414;
+  --shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  --radius: 12px;
+  }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  max-width: 100%;
+  display: grid;
+}
+
+h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  background-color:#dc2626;
+  color: white;
+  width: 100%;
+  height: 638px;
+  margin-top: -7px;
+  font-family: "Oswald", sans-serif;
+  font-size: 150px;
+
+}
+
+.apresentação{
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #252222;
+  font-family: "Oswald", sans-serif;
+}
+
+p{
+  font-size: 15px;
+  text-align: center;
+  padding-bottom: 10px;
+  color: #252222
+
+}
+
+.busca {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.busca input {
+  padding: 10px;
+  width: 260px;
+  border: 1px solid #ddd;
+  border-radius: var(--radius) 0 0 var(--radius);
+  outline: none;
+  background: var(--card);
+  color: var(--text);
+}
+
+.busca button {
+  padding: 10px 15px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+  border-radius: 0 var(--radius) var(--radius) 0;
+  transition: 0.2s;
+}
+
+.busca button:hover {
+  background: var(--primary-hover);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 0 80px;
+}
+
+.card {
+  position: relative;
+  background: var(--card);
+  border-radius: var(--radius);
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.img {
+  background-image: url('./img/apresentacao.jpg');
+  whidth: 100%;
+  height: 800px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;
+  color: white; 
+  background: linear-gradient(180deg, transparent, #180c08e6);
+}
+
+  .overlay h3 {
+    margin: 0;
+    font-size: 20px;
+    font-family: "Oswald", sans-serif;
+  }
+
+  .overlay p {
+    margin: 0;
+    font-size: 10px;
+    opacity: 0.8;
+    color: #ffff
+  }
+
+  .detalhes {
+    margin-top: 20px;
+  }
+
+  .voltar {
+    margin-bottom: 15px;
+    padding: 8px 12px;
+    border: none;
+    background: #e5e7eb;
+    color: var(--text);
+    cursor: pointer;
+    border-radius: var(--radius);
+    transition: 0.2s;
+  }
+
+  .voltar:hover {
+    background: #d1d5db;
+  }
+
+  .detalhesCard {
+    display: flex;
+    gap: 20px;
+    background: var(--card);
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+
+  .detalhesCard img {
+    width: 220px;
+    border-radius: var(--radius);
+  }
+
+  .infoDetalhes {
+    flex: 1;
+  }
+
+  .infoDetalhes h2 {
+    margin-top: 0;
+  }
+
+  .descricao {
+    margin-top: 10px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  /* STATUS */
+  .status {
+    text-align: center;
+    margin-top: 20px;
+    color: var(--muted);
+  }
+
+  .erro {
+    text-align: center;
+    color: #dc2626;
+    font-weight: bold;
+  }
+
+  footer {
+    text-align: center;
+    padding: 15px;
+    background: var(--primary);
+    margin-top: 30px;
+  }
+
+  footer p {
+    margin: 0;
+    color: white;
+    font-size: 14px;
+  }
